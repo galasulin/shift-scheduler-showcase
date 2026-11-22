@@ -61,8 +61,8 @@ Real app screenshots, captured from Sidur 1.1.0 running on an invented dataset: 
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/screens/01-login-a.png"><img src="assets/screens/01-login-a.png" width="100%"></a><br><sub><b>Login</b> · personal credentials</sub></td>
     <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" width="100%"></a><br><sub><b>Lockout and first login</b> · 5 attempts, 5 minutes</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 

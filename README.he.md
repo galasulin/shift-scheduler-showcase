@@ -63,8 +63,8 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/screens/01-login-a.png"><img src="assets/screens/01-login-a.png" width="100%"></a><br><sub><b>כניסה</b> · שם משתמש וסיסמה אישיים</sub></td>
     <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" width="100%"></a><br><sub><b>נעילה וכניסה ראשונה</b> · 5 ניסיונות, 5 דקות</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
