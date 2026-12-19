@@ -72,7 +72,7 @@ Real app screenshots, captured from Sidur 1.1.0 running on an invented dataset: 
 
 ## What it is
 
-**The problem.** A service business with five branches ran its staff schedule in separate Excel files. Hours were never fixed: they change with the season, the people and the week. Nobody could see who covers which hours or how many hours each employee was getting, and planning ahead meant copy-paste errors.
+**The problem.** A service business with several branches ran its staff schedule in separate Excel files. Hours were never fixed: they change with the season, the people and the week. Nobody could see who covers which hours or how many hours each employee was getting, and planning ahead meant copy-paste errors.
 
 **The solution.** Sidur replaces those spreadsheets with one Hebrew-first desktop app that runs from a single folder on one PC. No server, no cloud, no installation. Each assignment is a person with their own hours that day, a coverage strip shows what is left uncovered, and a finished week is locked.
 
