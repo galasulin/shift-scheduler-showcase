@@ -1,0 +1,8 @@
+defaults:
+  - scope:
+      path: "README.md"
+    values:
+      image:
+        path: /assets/banner.png
+        width: 1600
+        height: 800
