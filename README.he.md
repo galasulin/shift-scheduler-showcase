@@ -42,19 +42,19 @@
 
 <table>
   <tr>
-    <td width="33%"><a href="assets/real-app/01-week-view.png"><img src="assets/real-app/01-week-view.png" width="100%"></a><br><sub><b>שבוע</b> · חוסר כיסוי, עובד מעל היעד באדום, שורת היעדרויות</sub></td>
-    <td width="33%"><a href="assets/real-app/02-day-view-all-branches.png"><img src="assets/real-app/02-day-view-all-branches.png" width="100%"></a><br><sub><b>יום</b> · יום אחד בכל חמשת הסניפים</sub></td>
-    <td width="33%"><a href="assets/real-app/03-month-view.png"><img src="assets/real-app/03-month-view.png" width="100%"></a><br><sub><b>חודש</b> · יום עם שעות מיוחדות בסגול</sub></td>
+    <td width="33%"><a href="assets/real-app/01-week-view.png"><img src="assets/real-app/01-week-view.png" alt="תצוגת שבוע: חוסר כיסוי, עובד מעל היעד באדום ושורת היעדרויות" width="100%"></a><br><sub><b>שבוע</b> · חוסר כיסוי, עובד מעל היעד באדום, שורת היעדרויות</sub></td>
+    <td width="33%"><a href="assets/real-app/02-day-view-all-branches.png"><img src="assets/real-app/02-day-view-all-branches.png" alt="תצוגת יום: יום אחד בכל חמשת הסניפים" width="100%"></a><br><sub><b>יום</b> · יום אחד בכל חמשת הסניפים</sub></td>
+    <td width="33%"><a href="assets/real-app/03-month-view.png"><img src="assets/real-app/03-month-view.png" alt="תצוגת חודש עם יום של שעות מיוחדות בסגול" width="100%"></a><br><sub><b>חודש</b> · יום עם שעות מיוחדות בסגול</sub></td>
   </tr>
   <tr>
-    <td width="33%"><a href="assets/real-app/04-assign-shift-dialog.png"><img src="assets/real-app/04-assign-shift-dialog.png" width="100%"></a><br><sub><b>שיבוץ</b> · פנוי, חופף, סניף אחר, יעבור את היעד</sub></td>
-    <td width="33%"><a href="assets/real-app/05-employees.png"><img src="assets/real-app/05-employees.png" width="100%"></a><br><sub><b>עובדים</b> · רובריקה, סניפים, יעד שבועי</sub></td>
-    <td width="33%"><a href="assets/real-app/06-absences.png"><img src="assets/real-app/06-absences.png" width="100%"></a><br><sub><b>היעדרויות</b> · חופשה, מחלה, מילואים</sub></td>
+    <td width="33%"><a href="assets/real-app/04-assign-shift-dialog.png"><img src="assets/real-app/04-assign-shift-dialog.png" alt="חלון שיבוץ משמרת: מי פנוי, חופף, בסניף אחר או יעבור את היעד" width="100%"></a><br><sub><b>שיבוץ</b> · פנוי, חופף, סניף אחר, יעבור את היעד</sub></td>
+    <td width="33%"><a href="assets/real-app/05-employees.png"><img src="assets/real-app/05-employees.png" alt="מסך עובדים: רובריקה, סניפים ויעד שבועי" width="100%"></a><br><sub><b>עובדים</b> · רובריקה, סניפים, יעד שבועי</sub></td>
+    <td width="33%"><a href="assets/real-app/06-absences.png"><img src="assets/real-app/06-absences.png" alt="מסך היעדרויות: חופשה, מחלה ומילואים" width="100%"></a><br><sub><b>היעדרויות</b> · חופשה, מחלה, מילואים</sub></td>
   </tr>
   <tr>
-    <td width="33%"><a href="assets/real-app/07-reports.png"><img src="assets/real-app/07-reports.png" width="100%"></a><br><sub><b>דוחות</b> · שעות מול יעד, שעות לא מכוסות</sub></td>
-    <td width="33%"><a href="assets/real-app/08-settings-opening-hours.png"><img src="assets/real-app/08-settings-opening-hours.png" width="100%"></a><br><sub><b>הגדרות</b> · שעות פתיחה, חריגה לתאריך, קיצורים</sub></td>
-    <td width="33%"><a href="assets/demo-preview.png"><img src="assets/demo-preview.png" width="100%"></a><br><sub><b>אב טיפוס</b> · הדמו הלחיץ משלב העיצוב</sub></td>
+    <td width="33%"><a href="assets/real-app/07-reports.png"><img src="assets/real-app/07-reports.png" alt="מסך דוחות: שעות מול יעד ושעות לא מכוסות" width="100%"></a><br><sub><b>דוחות</b> · שעות מול יעד, שעות לא מכוסות</sub></td>
+    <td width="33%"><a href="assets/real-app/08-settings-opening-hours.png"><img src="assets/real-app/08-settings-opening-hours.png" alt="מסך הגדרות: שעות פתיחה, חריגה לתאריך וקיצורים" width="100%"></a><br><sub><b>הגדרות</b> · שעות פתיחה, חריגה לתאריך, קיצורים</sub></td>
+    <td width="33%"><a href="assets/demo-preview.png"><img src="assets/demo-preview.png" alt="אב טיפוס לחיץ משלב העיצוב" width="100%"></a><br><sub><b>אב טיפוס</b> · הדמו הלחיץ משלב העיצוב</sub></td>
   </tr>
 </table>
 
@@ -63,7 +63,7 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" width="100%"></a><br><sub><b>נעילה וכניסה ראשונה</b> · 5 ניסיונות, 5 דקות</sub></td>
+    <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" alt="מסך כניסה: נעילה וכניסה ראשונה" width="100%"></a><br><sub><b>נעילה וכניסה ראשונה</b> · 5 ניסיונות, 5 דקות</sub></td>
     <td width="50%"></td>
   </tr>
 </table>

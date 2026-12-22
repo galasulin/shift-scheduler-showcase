@@ -40,19 +40,19 @@ Real app screenshots, captured from Sidur 1.1.0 running on an invented dataset: 
 
 <table>
   <tr>
-    <td width="33%"><a href="assets/real-app/01-week-view.png"><img src="assets/real-app/01-week-view.png" width="100%"></a><br><sub><b>Week</b> · coverage gap, an employee over target in red, absences row</sub></td>
-    <td width="33%"><a href="assets/real-app/02-day-view-all-branches.png"><img src="assets/real-app/02-day-view-all-branches.png" width="100%"></a><br><sub><b>Day</b> · one day across all five branches</sub></td>
-    <td width="33%"><a href="assets/real-app/03-month-view.png"><img src="assets/real-app/03-month-view.png" width="100%"></a><br><sub><b>Month</b> · a special-hours day in purple</sub></td>
+    <td width="33%"><a href="assets/real-app/01-week-view.png"><img src="assets/real-app/01-week-view.png" alt="Week view: coverage gap, an employee over target in red, and an absences row" width="100%"></a><br><sub><b>Week</b> · coverage gap, an employee over target in red, absences row</sub></td>
+    <td width="33%"><a href="assets/real-app/02-day-view-all-branches.png"><img src="assets/real-app/02-day-view-all-branches.png" alt="Day view: one day across all five branches" width="100%"></a><br><sub><b>Day</b> · one day across all five branches</sub></td>
+    <td width="33%"><a href="assets/real-app/03-month-view.png"><img src="assets/real-app/03-month-view.png" alt="Month view with a special-hours day in purple" width="100%"></a><br><sub><b>Month</b> · a special-hours day in purple</sub></td>
   </tr>
   <tr>
-    <td width="33%"><a href="assets/real-app/04-assign-shift-dialog.png"><img src="assets/real-app/04-assign-shift-dialog.png" width="100%"></a><br><sub><b>Assign</b> · free, overlapping, other branch, over target</sub></td>
-    <td width="33%"><a href="assets/real-app/05-employees.png"><img src="assets/real-app/05-employees.png" width="100%"></a><br><sub><b>Employees</b> · section, branches, weekly target</sub></td>
-    <td width="33%"><a href="assets/real-app/06-absences.png"><img src="assets/real-app/06-absences.png" width="100%"></a><br><sub><b>Absences</b> · vacation, sick, reserve duty</sub></td>
+    <td width="33%"><a href="assets/real-app/04-assign-shift-dialog.png"><img src="assets/real-app/04-assign-shift-dialog.png" alt="Assign shift dialog: who is free, overlapping, in another branch or over target" width="100%"></a><br><sub><b>Assign</b> · free, overlapping, other branch, over target</sub></td>
+    <td width="33%"><a href="assets/real-app/05-employees.png"><img src="assets/real-app/05-employees.png" alt="Employees screen: section, branches and weekly target" width="100%"></a><br><sub><b>Employees</b> · section, branches, weekly target</sub></td>
+    <td width="33%"><a href="assets/real-app/06-absences.png"><img src="assets/real-app/06-absences.png" alt="Absences screen: vacation, sick leave and reserve duty" width="100%"></a><br><sub><b>Absences</b> · vacation, sick, reserve duty</sub></td>
   </tr>
   <tr>
-    <td width="33%"><a href="assets/real-app/07-reports.png"><img src="assets/real-app/07-reports.png" width="100%"></a><br><sub><b>Reports</b> · hours vs. target, uncovered hours</sub></td>
-    <td width="33%"><a href="assets/real-app/08-settings-opening-hours.png"><img src="assets/real-app/08-settings-opening-hours.png" width="100%"></a><br><sub><b>Settings</b> · opening hours, date exception, presets</sub></td>
-    <td width="33%"><a href="assets/demo-preview.png"><img src="assets/demo-preview.png" width="100%"></a><br><sub><b>Prototype</b> · the clickable design-stage demo</sub></td>
+    <td width="33%"><a href="assets/real-app/07-reports.png"><img src="assets/real-app/07-reports.png" alt="Reports screen: hours against target and uncovered hours" width="100%"></a><br><sub><b>Reports</b> · hours vs. target, uncovered hours</sub></td>
+    <td width="33%"><a href="assets/real-app/08-settings-opening-hours.png"><img src="assets/real-app/08-settings-opening-hours.png" alt="Settings screen: opening hours, a date exception and presets" width="100%"></a><br><sub><b>Settings</b> · opening hours, date exception, presets</sub></td>
+    <td width="33%"><a href="assets/demo-preview.png"><img src="assets/demo-preview.png" alt="Clickable design-stage prototype" width="100%"></a><br><sub><b>Prototype</b> · the clickable design-stage demo</sub></td>
   </tr>
 </table>
 
@@ -61,7 +61,7 @@ Real app screenshots, captured from Sidur 1.1.0 running on an invented dataset: 
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" width="100%"></a><br><sub><b>Lockout and first login</b> · 5 attempts, 5 minutes</sub></td>
+    <td width="50%"><a href="assets/screens/01-login-b.png"><img src="assets/screens/01-login-b.png" alt="Login screen: lockout and first login" width="100%"></a><br><sub><b>Lockout and first login</b> · 5 attempts, 5 minutes</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
